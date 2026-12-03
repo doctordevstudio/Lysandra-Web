@@ -42,8 +42,6 @@
     window.Search.init();
     window.Pages.init();
 
-    window.Ads.init();
-
     // Load remote bits in parallel
     window.Tabs.init();                       // starts the first grid load
     await Promise.race([                      // never keep the splash waiting on a slow carousel
