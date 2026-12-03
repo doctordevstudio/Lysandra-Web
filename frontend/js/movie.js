@@ -35,7 +35,7 @@
       </div>`;
     const img = el.querySelector("img");
     if (img) img.addEventListener("error", () => { img.parentElement.classList.add("skeleton"); img.remove(); });
-    el.addEventListener("click", () => { window.Ads.onMovieClick(); openDetail(item); });
+    el.addEventListener("click", () => { openDetail(item); });
     return el;
   }
 
@@ -118,9 +118,7 @@
       else {
         const frag = document.createDocumentFragment();
         items.forEach((it) => { it.kind = my.kind; state.items.push(it); frag.appendChild(card(it)); });
-        if (items.length) frag.appendChild(window.Ads.slot());
         g.appendChild(frag);
-        if (items.length) window.Ads.fill();
       }
       state.page += 1;
     } catch (e) {
@@ -152,7 +150,6 @@
   async function onPlay() {
     const it = currentItem;
     if (!it) return;
-    if (!window.Ads.directOnce((it.kind || "m") + "_" + it.kinopoisk_id)) return;
     if (it.kind === "livetv" && !(it.player && it.player.length)) {
       const btn = $("dmPlay");
       btn.disabled = true;
