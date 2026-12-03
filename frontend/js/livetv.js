@@ -27,7 +27,7 @@
       </div>`;
     const img = el.querySelector("img");
     if (img) img.addEventListener("error", () => img.remove());
-    el.addEventListener("click", () => { window.Ads.onMovieClick(); window.Movie.openDetail(toItem(c)); });
+    el.addEventListener("click", () => { window.Movie.openDetail(toItem(c)); });
     return el;
   }
 
