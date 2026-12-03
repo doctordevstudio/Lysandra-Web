@@ -50,7 +50,6 @@
     }
     $("modalBackdrop").classList.add("open");
     $("formatDialog").classList.add("open");
-    window.Ads.fill();
   }
 
   function closeFormat() {
