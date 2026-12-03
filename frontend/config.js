@@ -15,14 +15,7 @@ window.LYSANDRA_CONFIG = {
   CLOW_URL: "assets/clown-sm.jpg",
 
   // Used ONLY until the backend serves /api/ads (backend should own these).
-  ADS_FALLBACK: {
-    vignette:    { zone: "11969115", src: "https://n6wxm.com/vignette.min.js" },
-    inpage_push: { zone: "11969112", src: "https://nap5k.com/tag.min.js" },
-    push:        { src: "https://5gvci.com/act/files/tag.min.js?z=11969109", cfasync: false },
-    popunder:    { zone: "11969100", src: "https://al5sm.com/tag.min.js" },
-    direct_link: "https://uplcm.com/4/11969104",
-    banner: null // { zone, src } once you create a Monetag banner zone
-  },
+  
 
   // Branding strings
   BRAND_NAME: "Lysandra",
