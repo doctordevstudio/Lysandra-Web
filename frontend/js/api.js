@@ -61,7 +61,6 @@
     livetvList: () => cached("/api/livetv", 120),
     livetvItem: (id) => req(`/api/livetv/${parseInt(id, 10)}`), // stream URLs: fetched only on Play, never cached
     carousel: () => cached("/api/carousel", 120),
-    ads: () => req("/api/ads"),
     settings: () => req("/api/settings"),
     dialogs: () => req("/api/dialogs"),
     page: (slug) => req(`/api/pages/${slug}`),
