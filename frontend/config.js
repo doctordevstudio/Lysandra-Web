@@ -4,7 +4,7 @@
  */
 window.LYSANDRA_CONFIG = {
   // e.g. "https://lysandra-api.onrender.com"
-  API_BASE: "https://lysandraweb.onrender.com",
+  API_BASE: "https://drdevhamza.onrender.com",
 
   // Telegram + contact
   TELEGRAM_JOIN: "https://t.me/lysandraapp",
